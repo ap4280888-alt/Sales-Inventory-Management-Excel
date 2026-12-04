@@ -1,4 +1,4 @@
-# Sales & Inventory Management System
+## Sales & Inventory Management System
 
 # Project Overview
 An Excel-based project designed to manage sales, inventory, and business performance using Microsoft Excel.
